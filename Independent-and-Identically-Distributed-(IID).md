@@ -1,6 +1,7 @@
 **Independent and Identically Distributed (IID)**
 
 In federated learning, Independent and Identically Distributed (IID) is a property that refers to the data distribution of the participating clients.
+
 **Independent** means that the data from each client is unrelated to those from other clients. This means that each client has its own unique set of data, and the data from one client does not depend on the data from other clients.
 
 **Identically Distributed** means that the data from each client is drawn from the same probability distribution. This means that each client's data is similar to other clients' data in terms of the features and labels they contain.
